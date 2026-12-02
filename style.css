@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #263c5a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.calculator {
+    background: #182438;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #aab7ca;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.display {
+    background: #0d1727;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    min-height: 85px;
+}
+
+#previous {
+    color: #91a3bd;
+    text-align: right;
+    min-height: 20px;
+    font-size: 14px;
+}
+
+#display {
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    width: 100%;
+    text-align: right;
+    font-size: 32px;
+    margin-top: 8px;
+}
+
+#display::placeholder {
+    color: white;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    background: #293950;
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #405674;
+    transform: scale(1.04);
+}
+
+.special {
+    background: #52647e;
+}
+
+.operator {
+    background: #e58c36;
+}
+
+.operator:hover {
+    background: #cf7620;
+}
+
+.equal {
+    background: #2196f3;
+    grid-column: span 2;
+}
+
+.equal:hover {
+    background: #0875ce;
+}
+
+.history {
+    margin-top: 25px;
+    border-top: 1px solid #40516a;
+    padding-top: 18px;
+}
+
+.history h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+#history-list {
+    color: #cbd5e1;
+    list-style: none;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+#history-list li {
+    padding: 8px;
+    border-bottom: 1px solid #35455c;
+}
+
+.history-clear {
+    width: 100%;
+    height: 40px;
+    font-size: 14px;
+    margin-top: 18px;
+    background: #a94444;
+}
+
+.history-clear:hover {
+    background: #c34e4e;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    button {
+        height: 52px;
+    }
+}
